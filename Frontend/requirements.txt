@@ -1,0 +1,6 @@
+streamlit>=1.40
+plotly
+pandas
+requests
+spacy>=3.7
+# one-time:  python -m spacy download en_core_web_sm

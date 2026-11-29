@@ -1,0 +1,10 @@
+python -m pip install -r requirements.txt
+python -m uvicorn Main:app --host 127.0.0.1 --port 8000
+
+Endpoints
+  GET  http://127.0.0.1:8000/health
+  POST http://127.0.0.1:8000/predict
+  POST http://127.0.0.1:8000/predict/batch
+
+The server loads Backend/at_kan_dgsr_full.pt (AT-KAN-DGSR, FinBERT encoder).
+Run uvicorn from the Backend folder, or from anywhere: the checkpoint path is absolute.
